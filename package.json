@@ -1,6 +1,6 @@
 {
   "name": "cineteca-personal",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Biblioteca cinematografica local con Letterboxd, TMDB y VLC",
   "main": "src/main.js",
   "private": true,

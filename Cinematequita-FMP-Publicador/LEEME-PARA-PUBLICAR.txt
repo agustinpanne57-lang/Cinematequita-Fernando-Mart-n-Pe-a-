@@ -1,0 +1,24 @@
+CINEMATEQUITA FERNANDO MARTIN PENA - PUBLICAR VERSIONES
+
+PARA USAR EL PUBLICADOR AUTOMATICO:
+
+CONFIGURACION INICIAL (SOLO UNA VEZ)
+1. Instala Git for Windows: https://git-scm.com/download/win
+2. En GitHub Desktop, inicia sesion y clona tu repositorio con File > Clone repository.
+3. Descomprime este paquete dentro de la carpeta clonada y acepta reemplazar los archivos.
+   NO borres la carpeta oculta .git.
+
+CADA VEZ QUE QUIERAS PUBLICAR UNA VERSION
+1. Copia los archivos nuevos del proyecto dentro de esa misma carpeta clonada.
+2. Ejecuta publicar-version.bat con doble clic.
+3. Presiona Enter para una version pequena (0.5.0 -> 0.5.1).
+4. Revisa la lista de archivos y confirma con S.
+
+El asistente sube los cambios y crea la etiqueta de version. GitHub Actions compila y publica
+el instalador de Windows automaticamente. No hace falta cargar archivos manualmente en GitHub.
+
+IMPORTANTE
+- Esto solo funciona dentro de una copia clonada con Git (debe existir la carpeta .git).
+- Nunca borres .git.
+- No subas tu token TMDB, settings.json, library.json ni archivos personales.
+- Si Git pide iniciar sesion, completa la autorizacion de GitHub.
